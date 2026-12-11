@@ -55,11 +55,16 @@ a{color:inherit}
 .bar .a{width:100%;background:#ffffff38}
 .bar .b{width:.36%;min-width:4px;background:var(--hot)}
 .bar em{position:absolute;inset:0 10px;display:flex;align-items:center;justify-content:space-between;font-style:normal;font-size:13px;color:#fff}
+.bar em span{position:static;border-radius:0}
 .dots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;height:30px}
 .dots span{border-radius:3px;background:var(--hot)}
 .dots span:first-child{background:#ffffff70}
 .scale{height:30px;border-radius:4px;background:linear-gradient(90deg,var(--hot),#ff7aaa)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center}
+.intro>div{display:grid;gap:20px}
+.me{width:clamp(150px,18vw,240px);height:auto;border-radius:14px;box-shadow:0 10px 30px #0006}
 @media(max-width:820px){.res{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.intro{grid-template-columns:minmax(0,1fr)}.me{width:160px;order:-1}}
 </style>
 <header class="top band" style="padding-block:0">
  <div class="wrap">
@@ -67,12 +72,17 @@ a{color:inherit}
    <nav aria-label="Sections"><a href="#work">Case studies</a><a href="#built">What I've built</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   </div>
   <div class="hero">
+   <div class="intro">
+    <div>
    <h1>I help teams ship AI products that work and pay for themselves.</h1>
    <p>Program, project and product manager. I run complex programs on time, on budget and in scope, from retail platforms at Sephora and payment hardware at Intuit to AI products built with coding agents as my delivery team.</p>
+    </div>
+    <img class="me" src="thom.jpg" width="240" height="300" alt="Thom Franklin">
+   </div>
    <div class="res">
     <a class="r" href="#ai-cost">
      <div class="n">$557 <i>→ $2</i></div>
-     <div class="bar" aria-hidden="true"><span class="a"></span><span class="b"></span><em><span>before</span><span>after</span></em></div>
+     <div class="bar" aria-hidden="true"><span class="a"></span><span class="b"></span></div>
      <div class="l">AI cost per client per month, measured after a re-architecture.</div>
      <div class="w">Advisory2Anyone · read the case study</div>
     </a>
